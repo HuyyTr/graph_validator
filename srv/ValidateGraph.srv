@@ -1,0 +1,5 @@
+string graph_data
+string map_data
+---
+bool is_valid
+string message

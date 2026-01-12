@@ -1,0 +1,5 @@
+<launch>
+    <node pkg="graph_validator" type="graph_validator_node.py" name="graph_validator" output="screen">
+        <rosparam command="load" file="$(find graph_validator)/param/graph_validator.yaml"/>
+    </node>
+</launch>
